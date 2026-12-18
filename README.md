@@ -1,6 +1,8 @@
 # INTERNATIONAL MIGRATION NETWORK
 
-*By- Atharva Tiwari, Aman Singh, Abhishek Mandlik*
+*By Atharva Tiwari, Aman Singh, and Abhishek Mandlik*
+
+**Abhishek’s contribution:** I built country-level migration graphs for 2005–2010 and 2015–2020, analyzed connections with NetworkX, and mapped flows with GeoPandas.
 
 The international migration network analyzes the migration of people across borders and helps us correlate this movement with various social, economic, environmental, and cultural factors. In our network, nodes represent countries, and links represent people migrating from one country to another. We found that the degree distribution of this network followed a power law, and the network was scale-free, meaning that few countries had the most movement of immigrants. Our primary focus was on the analysis of the impact of global events on this network and how communities developed over time.
 
